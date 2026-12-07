@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 24311656,
       "digest": "sha256:452c260bfc94fad3cc7e1fc03205056b7baa3a62b5cc188a12c773475c9f475f",
-      "download_count": 201,
+      "download_count": 264,
       "created_at": "2026-12-04T15:56:16Z",
       "updated_at": "2026-12-04T15:56:17Z",
       "browser_download_url": "https://github.com/redis/redis/releases/download/8.12.1/redis-full-8.12.1.tar.gz"
@@ -78,13 +78,13 @@
   "body": "Update urgency: `HIGH`: There are critical bugs that may affect a subset of users.\r\n\r\n### Bug fixes\r\n\r\n- #16307 With TLS enabled, clients could hang in the TLS handshake (and stay in `CLIENT LIST`) once the server had more than 1024 connections, due to an out-of-bounds read in the event loop",
   "reactions": {
     "url": "https://api.github.com/repos/redis/redis/releases/469380420/reactions",
-    "total_count": 3,
+    "total_count": 4,
     "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 1,
+    "heart": 2,
     "rocket": 0,
     "eyes": 0
   }
