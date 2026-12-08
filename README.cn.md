@@ -42,34 +42,51 @@ x install redis
 
 ## 发布
 
-- **最新版本**: `8.8.5` (2026-12-04)
+- **最新版本**: `8.12.2` (2026-12-08)
 - **最近提交**: 2026-12-03
 - **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 78,043 · **Fork**: 24,991 · **开放 issue**: 7,210 · **贡献者**: 867
+- **Star**: 78,052 · **Fork**: 24,997 · **开放 issue**: 7,219 · **贡献者**: 867
 
 ## 累计统计
 
-- **发布数**: 172 · **已合并 PR**: 5042 · **开放 PR**: 832 · **已关闭 issue**: 4876 · **开放 issue**: 2334 · **提交数**: 13495
+- **发布数**: 178 · **已合并 PR**: 5048 · **开放 PR**: 852 · **已关闭 issue**: 4878 · **开放 issue**: 2341 · **提交数**: 13495
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 8 | 58 | 90 | 22 | 45 | 71 |
-| last60d | 2026-10-08 | 17 | 176 | 171 | 39 | 77 | 244 |
-| 90d | 2026-09-08 | 22 | 231 | 218 | 48 | 93 | 300 |
-| last180d | 2026-06-10 | 40 | 409 | 285 | 94 | 124 | 513 |
-| 360d | 2025-12-12 | 64 | 725 | 367 | 168 | 172 | 882 |
-| last720d | 2024-12-17 | 98 | 1142 | 429 | 312 | 318 | 1198 |
+| 30d | 2026-11-08 | 14 | 64 | 108 | 24 | 52 | 71 |
+| last60d | 2026-10-09 | 23 | 182 | 188 | 41 | 83 | 244 |
+| 90d | 2026-09-09 | 28 | 234 | 236 | 50 | 99 | 300 |
+| last180d | 2026-06-11 | 46 | 412 | 305 | 96 | 130 | 513 |
+| 360d | 2025-12-13 | 70 | 730 | 387 | 170 | 179 | 882 |
+| last720d | 2024-12-18 | 100 | 1148 | 449 | 314 | 325 | 1198 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [redis-full-8.12.1.tar.gz](https://github.com/redis/redis/releases/download/8.12.1/redis-full-8.12.1.tar.gz) | 23.2 MiB | `native/unknown` |
+| [redis-full-8.12.2.tar.gz](https://github.com/redis/redis/releases/download/8.12.2/redis-full-8.12.2.tar.gz) | 23.2 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/redis) 上共有 **234** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**153** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `8.0.6` | ⚠️ outdated |
+| Debian 14 | `8.0.6` | ⚠️ outdated |
+| Debian 13 | `8.0.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `7.0.15` | ⚠️ outdated |
+| Homebrew | `8.12.1` | ✅ latest |
+| Nix unstable | `8.10.3` | ⚠️ outdated |
+| Void | `8.8.2` | ⚠️ outdated |
+| Alpine edge | `8.8.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `8.12.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -80,4 +97,4 @@ redis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T06:19:51Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T09:53:57Z._
