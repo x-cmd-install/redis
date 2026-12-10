@@ -14,12 +14,12 @@ x install redis
 
 ## Code insight
 
-Total: **476,281** lines of code across **1577** files in the top 5 languages.
+Total: **476,345** lines of code across **1577** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 262,804 | 60,853 | 40,458 | 504 |
-| Tcl | 97,698 | 13,001 | 15,674 | 247 |
+| C | 262,821 | 60,862 | 40,459 | 504 |
+| Tcl | 97,745 | 13,007 | 15,684 | 247 |
 | CHeader | 41,387 | 19,916 | 7,871 | 344 |
 | Json | 31,395 | 0 | 9 | 481 |
 | ModuleDef | 11,279 | 0 | 2,555 | 1 |
@@ -48,28 +48,45 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 78,066 · **Forks**: 24,997 · **Open issues**: 7,220 · **Contributors**: 868
+- **Stars**: 77,995 · **Forks**: 24,994 · **Open issues**: 7,221 · **Contributors**: 868
 
 ## Totals (cumulative)
 
-- **Releases**: 178 · **Merged PRs**: 5051 · **Open PRs**: 850 · **Closed issues**: 4880 · **Open issues**: 2340 · **Commits**: 13497
+- **Releases**: 178 · **Merged PRs**: 5052 · **Open PRs**: 853 · **Closed issues**: 4881 · **Open issues**: 2340 · **Commits**: 13498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 14 | 61 | 104 | 24 | 46 | 74 |
-| last60d | 2026-10-10 | 23 | 183 | 175 | 42 | 80 | 247 |
-| 90d | 2026-09-10 | 28 | 235 | 232 | 51 | 98 | 303 |
-| last180d | 2026-06-12 | 46 | 414 | 302 | 97 | 129 | 516 |
-| 360d | 2025-12-14 | 70 | 733 | 385 | 172 | 178 | 885 |
-| last720d | 2024-12-19 | 100 | 1150 | 447 | 316 | 324 | 1199 |
+| 30d | 2026-11-10 | 14 | 61 | 99 | 25 | 46 | 75 |
+| last60d | 2026-10-11 | 23 | 181 | 174 | 43 | 80 | 248 |
+| 90d | 2026-09-11 | 28 | 236 | 235 | 52 | 98 | 304 |
+| last180d | 2026-06-13 | 46 | 415 | 306 | 98 | 129 | 517 |
+| 360d | 2025-12-15 | 70 | 733 | 389 | 173 | 178 | 886 |
+| last720d | 2024-12-20 | 100 | 1151 | 451 | 316 | 324 | 1200 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [redis-full-8.12.2.tar.gz](https://github.com/redis/redis/releases/download/8.12.2/redis-full-8.12.2.tar.gz) | 23.2 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **237** distros on [repology.org](https://repology.org/project/redis). **14** are ✅ on the latest upstream release, **153** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `8.0.6` | ⚠️ outdated |
+| Debian 14 | `8.0.6` | ⚠️ outdated |
+| Debian 13 | `8.0.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `7.0.15` | ⚠️ outdated |
+| Homebrew | `8.12.2` | ✅ latest |
+| Nix unstable | `8.12.1` | ⚠️ outdated |
+| Void | `8.8.2` | ⚠️ outdated |
+| Alpine edge | `8.8.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `8.12.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +97,4 @@ Install metadata for redis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:48:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:04:10Z._
