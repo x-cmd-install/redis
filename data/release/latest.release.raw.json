@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 24320933,
       "digest": "sha256:29541480b7c953f555e18f0405fa3444a4df60e0140fcbfb7064d151b528d29a",
-      "download_count": 317,
+      "download_count": 404,
       "created_at": "2026-12-08T07:25:33Z",
       "updated_at": "2026-12-08T07:25:34Z",
       "browser_download_url": "https://github.com/redis/redis/releases/download/8.12.2/redis-full-8.12.2.tar.gz"
