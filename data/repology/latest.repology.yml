@@ -1,38 +1,45 @@
-- repo: aix_osp
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: redis
   visiblename: redis
-  version: 2.6.13
-  origversion: 2.6.13-1
+  version: 6.2.22
+  origversion: 6.2.22-1.module_el8.10.0+4197+3446deec
   status: legacy
-  vulnerable: true
-- repo: aix_osp
+  summary: A persistent key-value database
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: redis
   visiblename: redis
-  version: 2.6.14
-  origversion: 2.6.14-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: redis
-  visiblename: redis
-  version: 2.6.16
-  origversion: 2.6.16-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: redis
-  visiblename: redis
-  version: 2.6.17
-  origversion: 2.6.17-1
+  version: 6.2.24
+  origversion: 6.2.24-1.module_el8.10.0+4271+7f8f19af
   status: outdated
-  vulnerable: true
-- repo: aix_osp
+  summary: A persistent key-value database
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: redis
   visiblename: redis
-  version: 2.6.7
-  origversion: 2.6.7-1
-  status: legacy
-  vulnerable: true
+  version: 6.2.24
+  origversion: 6.2.24-2.module_el8.10.0+4410+d497f9c5
+  status: outdated
+  summary: A persistent key-value database
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
 - repo: almalinux_9
   subrepo: AppStream
   srcname: redis
@@ -73,34 +80,6 @@
     - BSD and MIT
   categories:
     - Unspecified
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: redis
-  visiblename: redis
-  version: 6.2.22
-  origversion: 6.2.22-1.module_el8.10.0+4197+3446deec
-  status: legacy
-  summary: A persistent key-value database
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - BSD and MIT
-  categories:
-    - Unspecified
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: redis
-  visiblename: redis
-  version: 6.2.24
-  origversion: 6.2.24-1.module_el8.10.0+4271+7f8f19af
-  status: outdated
-  summary: A persistent key-value database
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - BSD and MIT
-  categories:
-    - Unspecified
 - repo: almalinux_9
   subrepo: AppStream
   srcname: redis
@@ -121,13 +100,6 @@
     - BSD-3-Clause AND BSD-2-Clause AND MIT AND BSL-1.0
   categories:
     - Unspecified
-- repo: aix_osp
-  srcname: redis
-  visiblename: redis
-  version: 2.0.4
-  origversion: 2.0.4-1
-  status: legacy
-  vulnerable: true
 - repo: almalinux_9
   subrepo: AppStream
   srcname: redis
@@ -360,12 +332,24 @@
     - BSD-3-Clause AND BSD-2-Clause AND MIT AND BSL-1.0
   categories:
     - Unspecified
+- repo: exherbo
+  subrepo: net
+  srcname: dev-db/redis
+  visiblename: dev-db/redis
+  version: 8.12.2
+  origversion: null
+  status: newest
+  summary: Open source in-memory key-value store
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - dev-db
 - repo: chocolatey
   binname: redis
   visiblename: Redis
-  version: 8.12.1
+  version: 8.12.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Redis is the open source, in-memory data store used by millions of developers as a database, cache, streaming engine, and message broker.
 - repo: debian_experimental
   subrepo: experimental/main
@@ -399,25 +383,13 @@
     - lamby@debian.org
   categories:
     - database
-- repo: exherbo
-  subrepo: net
-  srcname: dev-db/redis
-  visiblename: dev-db/redis
-  version: 8.12.2
-  origversion: null
-  status: newest
-  summary: Open source in-memory key-value store
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - dev-db
 - repo: freebsd
   srcname: databases/redis
   binname: redis
   visiblename: databases/redis
-  version: 8.12.1
+  version: 8.12.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Persistent key-value database with built-in net interface
   maintainers:
     - bofh@freebsd.org
@@ -670,7 +642,7 @@
 - repo: nix_stable_26_05
   srcname: redis
   visiblename: redis
-  version: 8.8.4
+  version: 8.8.6
   origversion: null
   status: outdated
   summary: Open source, advanced key-value store
@@ -681,7 +653,7 @@
 - repo: nix_stable_26_11
   srcname: redis
   visiblename: redis
-  version: 8.10.3
+  version: 8.10.5
   origversion: null
   status: outdated
   summary: Open source, advanced key-value store
@@ -695,9 +667,9 @@
 - repo: nix_unstable
   srcname: redis
   visiblename: redis
-  version: 8.12.1
+  version: 8.12.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Open source, advanced key-value store
   maintainers:
     - hythera@github
@@ -915,6 +887,20 @@
   visiblename: redis
   version: 6.2.24
   origversion: 6.2.24-1.module+el8.10.0+40313+282db117
+  status: outdated
+  summary: A persistent key-value database
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: redis
+  visiblename: redis
+  version: 6.2.24
+  origversion: 6.2.24-2.module+el8.10.0+40533+89a63048
   status: outdated
   summary: A persistent key-value database
   maintainers:
@@ -1146,11 +1132,90 @@
   summary: In-memory database that persists on disk
   categories:
     - Net
-- repo: ibmi
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
   srcname: redis
   visiblename: redis
-  version: 6.0.10
-  origversion: 6.0.10-1
+  version: 6.2.6
+  origversion: 6.2.6-150400.3.28.1
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: redis
+  visiblename: redis
+  version: 7.2.4
+  origversion: 7.2.4-150600.1.2
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: redis
+  visiblename: redis
+  version: 7.2.4
+  origversion: 7.2.4-150600.3.12.1
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: redis
+  visiblename: redis
+  version: 7.2.4
+  origversion: 7.2.4-150600.3.15.1
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: redis
+  visiblename: redis
+  version: 7.2.4
+  origversion: 7.2.4-150600.3.18.1
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: redis
+  visiblename: redis
+  version: 7.2.4
+  origversion: 7.2.4-150600.3.21.1
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: redis
+  visiblename: redis
+  version: 7.2.4
+  origversion: 7.2.4-150600.3.3.1
   status: outdated
   summary: Persistent key-value database
   licenses:
@@ -1209,6 +1274,40 @@
   categories:
     - database
   vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: redis
+  visiblename: redis
+  version: 6.2.7
+  origversion: 6.2.7-1.module_el8.7.0+3288+a82c1b48
+  status: legacy
+  summary: A persistent key-value database
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: redis
+  binnames:
+    - redis
+    - redis-devel
+    - redis-doc
+    - redis-debuginfo
+    - redis-debugsource
+  visiblename: redis
+  version: 7.0.12
+  origversion: 7.0.12-2.module+el9.3.0+21263+4e58afe8
+  status: outdated
+  summary: A persistent key-value database
+  licenses:
+    - BSD-3-Clause AND BSD-2-Clause AND MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
   srcname: redis
@@ -1223,55 +1322,6 @@
   origversion: 6.2.6-1.el9
   status: legacy
   summary: A persistent key-value database
-  licenses:
-    - BSD and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: aix_osp
-  srcname: redis
-  visiblename: redis
-  version: 2.4.18
-  origversion: 2.4.18-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: redis
-  visiblename: redis
-  version: 2.4.2
-  origversion: 2.4.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: redis
-  visiblename: redis
-  version: 2.6.12
-  origversion: 2.6.12-1
-  status: legacy
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: redis
-  visiblename: redis
-  version: 6.0.9
-  origversion: 6.0.9-3.module+el8.4.0+10984+ed187465
-  status: outdated
-  summary: A persistent key-value database
-  licenses:
-    - BSD and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: redis
-  visiblename: redis
-  version: 6.2.7
-  origversion: 6.2.7-1.module_el8.7.0+3288+a82c1b48
-  status: legacy
-  summary: A persistent key-value database
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - BSD and MIT
   categories:
@@ -1322,6 +1372,13 @@
 - repo: aix_osp
   srcname: redis
   visiblename: redis
+  version: 2.0.4
+  origversion: 2.0.4-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
   version: 2.2.11
   origversion: 2.2.11-1
   status: legacy
@@ -1352,6 +1409,62 @@
   visiblename: redis
   version: 2.4.17
   origversion: 2.4.17-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.4.18
+  origversion: 2.4.18-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.4.2
+  origversion: 2.4.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.6.12
+  origversion: 2.6.12-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.6.13
+  origversion: 2.6.13-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.6.14
+  origversion: 2.6.14-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.6.16
+  origversion: 2.6.16-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.6.17
+  origversion: 2.6.17-1
+  status: outdated
+  vulnerable: true
+- repo: aix_osp
+  srcname: redis
+  visiblename: redis
+  version: 2.6.7
+  origversion: 2.6.7-1
   status: legacy
   vulnerable: true
 - repo: almalinux_8
@@ -1848,25 +1961,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: redis
-  binnames:
-    - redis
-    - redis-devel
-    - redis-doc
-    - redis-debuginfo
-    - redis-debugsource
-  visiblename: redis
-  version: 7.0.12
-  origversion: 7.0.12-2.module+el9.3.0+21263+4e58afe8
-  status: outdated
-  summary: A persistent key-value database
-  licenses:
-    - BSD-3-Clause AND BSD-2-Clause AND MIT
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: centos_stream_8
   subrepo: AppStream
   srcname: redis
@@ -1939,19 +2033,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: redis
-  visiblename: redis
-  version: 6.0.9
-  origversion: 6.0.9-5.module+el8.4.0+12929+1bb0d2aa
-  status: outdated
-  summary: A persistent key-value database
-  licenses:
-    - BSD and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: chromebrew
   srcname: redis
   visiblename: redis
@@ -1974,23 +2055,6 @@
     - tbier@posteo.de
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye/main
-  srcname: redis
-  binnames:
-    - redis
-    - redis-sentinel
-    - redis-server
-    - redis-tools
-  visiblename: redis
-  version: 6.0.16
-  origversion: 5:6.0.16-1+deb11u2
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - database
-  vulnerable: true
-- repo: debian_11
   subrepo: bullseye-security/main
   srcname: redis
   binnames:
@@ -2007,8 +2071,8 @@
   categories:
     - database
   vulnerable: true
-- repo: debian_12
-  subrepo: bookworm/main
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: redis
   binnames:
     - redis
@@ -2016,8 +2080,8 @@
     - redis-server
     - redis-tools
   visiblename: redis
-  version: 7.0.15
-  origversion: 5:7.0.15-1~deb12u7
+  version: 6.0.16
+  origversion: 5:6.0.16-1+deb11u2
   status: outdated
   maintainers:
     - lamby@debian.org
@@ -2035,6 +2099,23 @@
   visiblename: redis
   version: 7.0.15
   origversion: 5:7.0.15-1~deb12u10
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - database
+  vulnerable: true
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: redis
+  binnames:
+    - redis
+    - redis-sentinel
+    - redis-server
+    - redis-tools
+  visiblename: redis
+  version: 7.0.15
+  origversion: 5:7.0.15-1~deb12u7
   status: outdated
   maintainers:
     - lamby@debian.org
@@ -2109,6 +2190,23 @@
   categories:
     - database
   vulnerable: true
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: redis
+  binnames:
+    - redis
+    - redis-sentinel
+    - redis-server
+    - redis-tools
+  visiblename: redis
+  version: 8.0.6
+  origversion: 5:8.0.6-4
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - database
+  vulnerable: true
 - repo: deepin_23
   subrepo: main
   srcname: redis
@@ -2168,7 +2266,7 @@
     - redis-tools
   visiblename: redis
   version: 8.0.6
-  origversion: 5:8.0.6-3
+  origversion: 5:8.0.6-4
   status: outdated
   maintainers:
     - lamby@debian.org
@@ -2207,6 +2305,32 @@
   version: 5.0.3
   origversion: 5.0.3-5.module+el8.4.0+12927+b9845322
   status: legacy
+  summary: A persistent key-value database
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: redis
+  visiblename: redis
+  version: 6.0.9
+  origversion: 6.0.9-3.module+el8.4.0+10984+ed187465
+  status: outdated
+  summary: A persistent key-value database
+  licenses:
+    - BSD and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: redis
+  visiblename: redis
+  version: 6.0.9
+  origversion: 6.0.9-5.module+el8.4.0+12929+1bb0d2aa
+  status: outdated
   summary: A persistent key-value database
   licenses:
     - BSD and MIT
@@ -2324,6 +2448,18 @@
   origversion: null
   status: legacy
   summary: Persistent key-value database, with built-in net interface
+  vulnerable: true
+- repo: ibmi
+  srcname: redis
+  visiblename: redis
+  version: 6.0.10
+  origversion: 6.0.10-1
+  status: outdated
+  summary: Persistent key-value database
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: kali_rolling
   subrepo: main
@@ -2603,84 +2739,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: redis
-  visiblename: redis
-  version: 6.2.6
-  origversion: 6.2.6-150400.3.28.1
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: redis
-  visiblename: redis
-  version: 7.2.4
-  origversion: 7.2.4-150600.3.12.1
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: redis
-  visiblename: redis
-  version: 7.2.4
-  origversion: 7.2.4-150600.3.15.1
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: redis
-  visiblename: redis
-  version: 7.2.4
-  origversion: 7.2.4-150600.3.18.1
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: redis
-  visiblename: redis
-  version: 7.2.4
-  origversion: 7.2.4-150600.3.21.1
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: redis
-  visiblename: redis
-  version: 7.2.4
-  origversion: 7.2.4-150600.3.3.1
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: redis
@@ -2707,19 +2765,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: redis
-  visiblename: redis
-  version: 7.2.4
-  origversion: 7.2.4-150600.1.2
-  status: outdated
-  summary: Persistent key-value database
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: openwrt_23_05_x86_64
   subrepo: packages
   srcname: feeds/packages/libs/redis
@@ -2797,23 +2842,6 @@
     - jan.pavlinec1@gmail.com
   categories:
     - libs
-  vulnerable: true
-- repo: pardus_21
-  subrepo: updates/main
-  srcname: redis
-  binnames:
-    - redis
-    - redis-sentinel
-    - redis-server
-    - redis-tools
-  visiblename: redis
-  version: 6.0.16
-  origversion: 5:6.0.16-1+deb11u9
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - database
   vulnerable: true
 - repo: pardus_21
   subrepo: main
@@ -2832,8 +2860,25 @@
   categories:
     - database
   vulnerable: true
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: redis
+  binnames:
+    - redis
+    - redis-sentinel
+    - redis-server
+    - redis-tools
+  visiblename: redis
+  version: 6.0.16
+  origversion: 5:6.0.16-1+deb11u9
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - database
+  vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: redis
   binnames:
     - redis
@@ -2850,7 +2895,7 @@
     - database
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: redis
   binnames:
     - redis
@@ -3052,7 +3097,7 @@
     - BSD-3-Clause
   vulnerable: true
 - repo: ubuntu_24_04
-  subrepo: noble/universe
+  subrepo: noble-updates/universe
   srcname: redis
   binnames:
     - redis
@@ -3061,24 +3106,22 @@
     - redis-tools
   visiblename: redis
   version: 7.0.15
-  origversion: 5:7.0.15-1build2
+  origversion: 5:7.0.15-1ubuntu0.24.04.6
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky-updates/universe
+- repo: ubuntu_14_04
+  subrepo: trusty-updates/universe
   srcname: redis
   binnames:
-    - redis
-    - redis-sentinel
     - redis-server
     - redis-tools
   visiblename: redis
-  version: 7.0.15
-  origversion: 5:7.0.15-3ubuntu0.1
+  version: 2.8.4
+  origversion: 2:2.8.4-2ubuntu0.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3097,21 +3140,6 @@
   status: outdated
   maintainers:
     - lamby@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty-updates/universe
-  srcname: redis
-  binnames:
-    - redis-server
-    - redis-tools
-  visiblename: redis
-  version: 2.8.4
-  origversion: 2:2.8.4-2ubuntu0.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
   vulnerable: true
@@ -3148,23 +3176,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: redis
-  binnames:
-    - redis
-    - redis-server
-    - redis-tools
-    - redis-sentinel
-  visiblename: redis
-  version: 4.0.9
-  origversion: 5:4.0.9-1
-  status: outdated
-  maintainers:
-    - lamby@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic-updates/universe
   srcname: redis
   binnames:
@@ -3178,6 +3189,23 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: redis
+  binnames:
+    - redis
+    - redis-server
+    - redis-tools
+    - redis-sentinel
+  visiblename: redis
+  version: 4.0.9
+  origversion: 5:4.0.9-1
+  status: outdated
+  maintainers:
+    - lamby@debian.org
   categories:
     - universe/misc
   vulnerable: true
@@ -3250,7 +3278,7 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_24_04
-  subrepo: noble-updates/universe
+  subrepo: noble/universe
   srcname: redis
   binnames:
     - redis
@@ -3259,7 +3287,7 @@
     - redis-tools
   visiblename: redis
   version: 7.0.15
-  origversion: 5:7.0.15-1ubuntu0.24.04.6
+  origversion: 5:7.0.15-1build2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3283,8 +3311,8 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing-updates/universe
+- repo: ubuntu_25_04
+  subrepo: plucky-updates/universe
   srcname: redis
   binnames:
     - redis
@@ -3292,8 +3320,8 @@
     - redis-server
     - redis-tools
   visiblename: redis
-  version: 8.0.2
-  origversion: 5:8.0.2-3ubuntu0.25.10.1
+  version: 7.0.15
+  origversion: 5:7.0.15-3ubuntu0.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3317,8 +3345,8 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/universe
+- repo: ubuntu_25_10
+  subrepo: questing-updates/universe
   srcname: redis
   binnames:
     - redis
@@ -3326,8 +3354,8 @@
     - redis-server
     - redis-tools
   visiblename: redis
-  version: 8.0.5
-  origversion: 5:8.0.5-1ubuntu0.1
+  version: 8.0.2
+  origversion: 5:8.0.2-3ubuntu0.25.10.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3348,6 +3376,23 @@
   status: outdated
   maintainers:
     - lamby@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/universe
+  srcname: redis
+  binnames:
+    - redis
+    - redis-sentinel
+    - redis-server
+    - redis-tools
+  visiblename: redis
+  version: 8.0.5
+  origversion: 5:8.0.5-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
   vulnerable: true
@@ -3379,6 +3424,23 @@
   visiblename: redis
   version: 8.0.6
   origversion: 5:8.0.6-3
+  status: outdated
+  maintainers:
+    - lamby@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: redis
+  binnames:
+    - redis
+    - redis-sentinel
+    - redis-server
+    - redis-tools
+  visiblename: redis
+  version: 8.0.6
+  origversion: 5:8.0.6-4
   status: outdated
   maintainers:
     - lamby@debian.org
