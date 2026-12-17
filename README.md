@@ -48,28 +48,45 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 77,991 · **Forks**: 24,999 · **Open issues**: 7,226 · **Contributors**: 870
+- **Stars**: 78,005 · **Forks**: 24,999 · **Open issues**: 7,229 · **Contributors**: 870
 
 ## Totals (cumulative)
 
-- **Releases**: 178 · **Merged PRs**: 5070 · **Open PRs**: 862 · **Closed issues**: 4886 · **Open issues**: 2340 · **Commits**: 13516
+- **Releases**: 178 · **Merged PRs**: 5070 · **Open PRs**: 867 · **Closed issues**: 4886 · **Open issues**: 2343 · **Commits**: 13516
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 13 | 62 | 105 | 26 | 45 | 75 |
-| last60d | 2026-10-17 | 23 | 172 | 172 | 45 | 77 | 240 |
-| 90d | 2026-09-17 | 28 | 230 | 239 | 54 | 97 | 319 |
-| last180d | 2026-06-19 | 46 | 424 | 315 | 99 | 124 | 531 |
-| 360d | 2025-12-21 | 70 | 742 | 400 | 175 | 176 | 904 |
-| last720d | 2024-12-26 | 100 | 1163 | 461 | 318 | 322 | 1214 |
+| 30d | 2026-11-17 | 13 | 57 | 106 | 23 | 46 | 75 |
+| last60d | 2026-10-18 | 23 | 167 | 176 | 44 | 77 | 240 |
+| 90d | 2026-09-18 | 23 | 226 | 242 | 54 | 100 | 319 |
+| last180d | 2026-06-20 | 46 | 424 | 320 | 99 | 127 | 531 |
+| 360d | 2025-12-22 | 70 | 742 | 405 | 174 | 179 | 904 |
+| last720d | 2024-12-27 | 100 | 1163 | 466 | 318 | 325 | 1212 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [redis-full-8.12.2.tar.gz](https://github.com/redis/redis/releases/download/8.12.2/redis-full-8.12.2.tar.gz) | 23.2 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **243** distros on [repology.org](https://repology.org/project/redis). **20** are ✅ on the latest upstream release, **150** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `8.0.6` | ⚠️ outdated |
+| Debian 14 | `8.0.6` | ⚠️ outdated |
+| Debian 13 | `8.0.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.0.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `7.0.15` | ⚠️ outdated |
+| Homebrew | `8.12.2` | ✅ latest |
+| Nix unstable | `8.12.2` | ✅ latest |
+| Void | `8.8.2` | ⚠️ outdated |
+| Alpine edge | `8.8.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `8.12.2` | ✅ latest |
 
 ## Improve this data
 
@@ -80,4 +97,4 @@ Install metadata for redis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:04:18Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:43:24Z._
