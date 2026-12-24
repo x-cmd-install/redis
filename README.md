@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 78,124 · **Forks**: 25,006 · **Open issues**: 7,233 · **Contributors**: 873
+- **Stars**: 78,011 · **Forks**: 25,005 · **Open issues**: 7,238 · **Contributors**: 873
 
 ## Totals (cumulative)
 
-- **Releases**: 178 · **Merged PRs**: 5080 · **Open PRs**: 871 · **Closed issues**: 4890 · **Open issues**: 2343 · **Commits**: 13526
+- **Releases**: 178 · **Merged PRs**: 5080 · **Open PRs**: 878 · **Closed issues**: 4891 · **Open issues**: 2347 · **Commits**: 13526
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 12 | 49 | 97 | 6 | 28 | 71 |
-| last60d | 2026-10-24 | 23 | 155 | 165 | 44 | 73 | 221 |
-| 90d | 2026-09-24 | 23 | 227 | 233 | 55 | 91 | 325 |
-| last180d | 2026-06-26 | 46 | 419 | 326 | 103 | 125 | 528 |
-| 360d | 2025-12-28 | 70 | 747 | 408 | 178 | 177 | 914 |
-| last720d | 2025-01-02 | 100 | 1171 | 469 | 320 | 322 | 1221 |
+| 30d | 2026-11-24 | 12 | 46 | 103 | 7 | 32 | 71 |
+| last60d | 2026-10-25 | 23 | 154 | 173 | 45 | 75 | 221 |
+| 90d | 2026-09-25 | 23 | 227 | 239 | 56 | 95 | 325 |
+| last180d | 2026-06-27 | 46 | 417 | 334 | 104 | 129 | 528 |
+| 360d | 2025-12-29 | 70 | 745 | 416 | 178 | 180 | 914 |
+| last720d | 2025-01-03 | 100 | 1170 | 477 | 320 | 326 | 1221 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for redis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:51:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:57:11Z._
