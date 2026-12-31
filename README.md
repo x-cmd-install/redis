@@ -14,15 +14,15 @@ x install redis
 
 ## Code insight
 
-Total: **477,284** lines of code across **1578** files in the top 5 languages.
+Total: **478,136** lines of code across **1578** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 263,109 | 60,955 | 40,475 | 504 |
-| Tcl | 98,383 | 13,126 | 15,768 | 248 |
-| CHeader | 41,400 | 19,929 | 7,875 | 344 |
-| Json | 31,395 | 0 | 9 | 481 |
-| ModuleDef | 11,279 | 0 | 2,555 | 1 |
+| C | 263,323 | 60,994 | 40,493 | 504 |
+| Tcl | 98,989 | 13,251 | 15,830 | 248 |
+| CHeader | 41,415 | 19,936 | 7,879 | 344 |
+| Json | 31,409 | 0 | 9 | 481 |
+| ModuleDef | 11,282 | 0 | 2,555 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `8.12.2` (2026-12-08)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 78,193 · **Forks**: 25,003 · **Open issues**: 7,244 · **Contributors**: 875
+- **Stars**: 78,211 · **Forks**: 25,007 · **Open issues**: 7,252 · **Contributors**: 875
 
 ## Totals (cumulative)
 
-- **Releases**: 178 · **Merged PRs**: 5086 · **Open PRs**: 895 · **Closed issues**: 4892 · **Open issues**: 2352 · **Commits**: 13532
+- **Releases**: 178 · **Merged PRs**: 5087 · **Open PRs**: 900 · **Closed issues**: 4893 · **Open issues**: 2359 · **Commits**: 13533
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 12 | 37 | 113 | 6 | 34 | 61 |
-| last60d | 2026-10-31 | 15 | 121 | 185 | 40 | 74 | 195 |
-| 90d | 2026-10-01 | 23 | 224 | 251 | 54 | 99 | 319 |
-| last180d | 2026-07-03 | 46 | 410 | 346 | 93 | 130 | 518 |
-| 360d | 2026-01-04 | 70 | 749 | 433 | 176 | 185 | 902 |
-| last720d | 2025-01-09 | 100 | 1172 | 493 | 320 | 329 | 1223 |
+| 30d | 2026-12-01 | 12 | 36 | 117 | 7 | 41 | 62 |
+| last60d | 2026-11-01 | 15 | 119 | 189 | 41 | 81 | 196 |
+| 90d | 2026-10-02 | 23 | 225 | 256 | 55 | 106 | 320 |
+| last180d | 2026-07-04 | 46 | 411 | 351 | 94 | 136 | 519 |
+| 360d | 2026-01-05 | 70 | 747 | 437 | 177 | 191 | 903 |
+| last720d | 2025-01-10 | 100 | 1173 | 498 | 321 | 335 | 1224 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for redis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:59:58Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:04:28Z._
